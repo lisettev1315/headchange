@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Halo Helmet AR</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+  <style>
+    html,body { height:100%; margin:0; background:#000; }
+    model-viewer { width:100vw; height:100vh; display:block; }
+    .hint {
+      position: absolute; left:10px; top:10px; z-index:10;
+      color:#bfb; font-family:Arial,sans-serif; background:rgba(0,0,0,0.35);
+      padding:8px 10px; border-radius:6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="hint">Tap "AR" to view in augmented reality</div>
+
+  <model-viewer
+    id="helmetViewer"
+    src="assets/halo.glb"
+    ios-src="assets/halo.usdz"
+    alt="Halo Helmet"
+    ar ar-modes="webxr scene-viewer quick-look"
+    camera-controls
+    auto-rotate
+    environment-image="neutral"
+    shadow-intensity="1"
+    style="background:black;">
+  </model-viewer>
+
+</body>
+</html>
